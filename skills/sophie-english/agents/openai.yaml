@@ -1,0 +1,4 @@
+interface:
+  display_name: "Софи Инглиш"
+  short_description: "Уроки семейного английского по видео Софи"
+  default_prompt: "Используй $sophie-english для следующего урока по видео Easy English with Sophie."

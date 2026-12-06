@@ -57,3 +57,5 @@ body{font-size:16px}.intro-description,.block-description{font-size:16px}.lesson
 
 .family-weekend #family-scene-art {background-image:url('./weekend-cover.jpg');background-size:cover;background-position:center}
 .family-weekend .lesson-tag{background:#eadbff;color:#4b326c}
+.family-night #family-scene-art {background-image:url('./night-cover.jpg');background-size:cover;background-position:center}
+.family-night .lesson-tag{background:#e1dff9;color:#3e356a}
