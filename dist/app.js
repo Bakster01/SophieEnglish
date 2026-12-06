@@ -1,5 +1,5 @@
 import {attachWordReorder,moveWord} from './reorder.js?v=day13-20261205';
-import {getLesson} from './lessons.js?v=lesson-catalog-2';
+import {getLesson} from './lessons.js?v=lesson-catalog-3';
 import {tokenize,checkOrder,loadProgress,saveProgress} from './core.js?v=day13-20261205';
 import {createPlayer} from './player.js?v=day13-20261205';
 const $=id=>document.getElementById(id);
@@ -14,6 +14,7 @@ $('lesson-source').href='https://www.youtube.com/watch?v='+lesson.videoId;
 $('lesson-source').textContent=lesson.sourceTitle;
 document.body.classList.toggle('family-weekend',lesson.id==='family-weekend');
 document.body.classList.toggle('family-night',lesson.id==='family-night');
+document.body.classList.toggle('school-morning',lesson.id==='school-morning');
 $('lesson-tag').textContent=lesson.title.toUpperCase()+' · ПРАКТИКА РЕЧИ';
 $('lesson-description').textContent=lesson.subtitle;
 $('audio-title').textContent='Easy English with Sophie';

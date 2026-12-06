@@ -28,3 +28,6 @@ h2{font-size:clamp(1.42rem,3vw,1.96rem);line-height:1.15;letter-spacing:-.035em;
 .night .lesson-action{background:#e5e3fc;color:#393365}
 @media (max-width:650px){.lesson-grid{grid-template-columns:1fr}.cover{height:clamp(160px,54vw,215px)}.site-header{padding-block:15px}.video-source{font-size:.78rem;text-align:right}.lesson-content{padding:14px 16px 16px}}
 @media (prefers-reduced-motion:reduce){.lesson-link{transition:none}.lesson-link:hover{transform:none}}
+
+.school-cover{background-color:#f5dcad;background-image:url('./school-cover.jpg');background-size:cover;background-position:center}
+.school .lesson-action{background:#ffefd0;color:#583b4d}
