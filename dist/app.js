@@ -1,19 +1,25 @@
 import {attachWordReorder,moveWord} from './reorder.js?v=day13-20261205';
-import {lesson} from './lessons.js?v=full-episode-1';
+import {getLesson} from './lessons.js?v=lesson-catalog-1';
 import {tokenize,checkOrder,loadProgress,saveProgress} from './core.js?v=day13-20261205';
 import {createPlayer} from './player.js?v=day13-20261205';
 const $=id=>document.getElementById(id);
+const requestedLesson=new URLSearchParams(location.search).get('lesson');
+const lesson=await getLesson(requestedLesson);
 const {blocks,progressKey}=lesson;
 let playingScene=false;
 const familySceneArt = $('family-scene-art');
 document.title=lesson.title+' — Софи Инглиш';
+$('lesson-title').textContent=lesson.title;
+$('lesson-source').href='https://www.youtube.com/watch?v='+lesson.videoId;
+$('lesson-source').textContent=lesson.sourceTitle;
+document.body.classList.toggle('family-weekend',lesson.id==='family-weekend');
 $('lesson-tag').textContent=lesson.title.toUpperCase()+' · ПРАКТИКА РЕЧИ';
 $('lesson-description').textContent=lesson.subtitle;
 $('audio-title').textContent='Easy English with Sophie';
 $('audio-description').textContent='Оригинальная аудиодорожка · '+lesson.duration;
 $('lesson-audio').dataset.audioSrc=lesson.audioSrc;
 $('lesson-audio').dataset.audioSize=lesson.audioSize;
-$('reset-title').textContent='Сбросить прогресс урока «Семейное утро»?';
+$('reset-title').textContent='Сбросить прогресс урока «'+lesson.title+'»?';
 
 const all=blocks.flatMap(b=>b.phrases);
 let storage;try{storage=window.localStorage;}catch{}

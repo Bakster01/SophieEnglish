@@ -54,3 +54,6 @@ body{font-size:16px}.intro-description,.block-description{font-size:16px}.lesson
 .family-morning .brand-icon{background:#ffda8d;color:#683868}
 .family-morning .video-card{overflow:hidden}
 @media (max-width:720px){.family-morning .video-column{order:initial}}
+
+.family-weekend #family-scene-art {background-image:url('./weekend-cover.jpg');background-size:cover;background-position:center}
+.family-weekend .lesson-tag{background:#eadbff;color:#4b326c}
